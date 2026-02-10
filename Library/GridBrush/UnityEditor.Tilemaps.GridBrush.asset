@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Default Brush
   m_EditorClassIdentifier: 
   m_Cells:
-  - m_Tile: {fileID: 11400000, guid: a62a13fda21a9104fbd3a119d7e105d8, type: 2}
+  - m_Tile: {fileID: 11400000, guid: 4c3d3f5479ad7284fba0356848ba442a, type: 2}
     m_Matrix:
       e00: 1
       e01: 0
@@ -39,5 +39,5 @@ MonoBehaviour:
   m_FloodFillContiguousOnly: 1
   m_LastPickedLayout: 0
   m_LastPickedCellSwizzle: 0
-  m_LastPickedCellSize: {x: 1, y: 1, z: 0}
+  m_LastPickedCellSize: {x: 1, y: 2, z: 0}
   m_LastPickedCellGap: {x: 0, y: 0, z: 0}

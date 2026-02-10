@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 0950a09fac0f15042baa5a0ec5ac5393
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - MainTilemap: {instanceID: 0}
+  - TilledSoil: {fileID: 11400000, guid: b7fc3dfae2b15e941aa40f4712aff754, type: 2}
+  - Grass: {fileID: 11400000, guid: a62a13fda21a9104fbd3a119d7e105d8, type: 2}
+  - SelectedCrop: {fileID: 11400000, guid: 8d14b73a43ebbbf4986977df6d845487, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

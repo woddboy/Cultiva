@@ -179,8 +179,8 @@
     <Compile Include="Library\PackageCache\com.unity.inputsystem@e2c83221d2dc\InputSystem\Controls\InputControlLayout.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@e2c83221d2dc\InputSystem\Plugins\Steam\SteamSupport.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@e2c83221d2dc\InputSystem\Controls\InputControlList.cs" />
-    <Compile Include="Library\PackageCache\com.unity.inputsystem@e2c83221d2dc\InputSystem\Utilities\JsonParser.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@e2c83221d2dc\InputSystem\Plugins\HID\HIDDescriptorWindow.cs" />
+    <Compile Include="Library\PackageCache\com.unity.inputsystem@e2c83221d2dc\InputSystem\Utilities\JsonParser.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@e2c83221d2dc\InputSystem\Controls\Processors\AxisDeadzoneProcessor.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@e2c83221d2dc\InputSystem\Plugins\Steam\SteamControllerType.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@e2c83221d2dc\InputSystem\Plugins\Users\InputUserSettings.cs" />
@@ -294,8 +294,8 @@
     <Compile Include="Library\PackageCache\com.unity.inputsystem@e2c83221d2dc\InputSystem\Actions\Composites\OneModifierComposite.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@e2c83221d2dc\InputSystem\Editor\PropertyDrawers\InputActionReferenceSearchProviders.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@e2c83221d2dc\InputSystem\Utilities\DisplayStringFormatAttribute.cs" />
-    <Compile Include="Library\PackageCache\com.unity.inputsystem@e2c83221d2dc\InputSystem\Controls\Processors\CompensateRotationProcessor.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@e2c83221d2dc\InputSystem\Editor\Settings\InputSettingsProvider.cs" />
+    <Compile Include="Library\PackageCache\com.unity.inputsystem@e2c83221d2dc\InputSystem\Controls\Processors\CompensateRotationProcessor.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@e2c83221d2dc\InputSystem\State\InputState.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@e2c83221d2dc\InputSystem\Controls\Vector2Control.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@e2c83221d2dc\InputSystem\Devices\Pointer.cs" />
@@ -345,8 +345,8 @@
     <Compile Include="Library\PackageCache\com.unity.inputsystem@e2c83221d2dc\InputSystem\InputFeatureNames.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@e2c83221d2dc\InputSystem\Editor\DeviceSimulator\InputSystemPlugin.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@e2c83221d2dc\InputSystem\Controls\Processors\InvertVector3Processor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.inputsystem@e2c83221d2dc\InputSystem\Plugins\Steam\SteamIGAConverter.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@e2c83221d2dc\InputSystem\Devices\InputDeviceChange.cs" />
+    <Compile Include="Library\PackageCache\com.unity.inputsystem@e2c83221d2dc\InputSystem\Plugins\Steam\SteamIGAConverter.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@e2c83221d2dc\InputSystem\Editor\PropertyDrawers\InputControlPathDrawer.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@e2c83221d2dc\InputSystem\Editor\Internal\AdvancedDropdown\AdvancedDropdownGUI.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@e2c83221d2dc\InputSystem\Actions\InputActionAsset.cs" />
@@ -429,8 +429,8 @@
     <Compile Include="Library\PackageCache\com.unity.inputsystem@e2c83221d2dc\InputSystem\Utilities\Observables\SelectObservable.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@e2c83221d2dc\InputSystem\Devices\InputDevice.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@e2c83221d2dc\InputSystem\Plugins\WebGL\WebGLGamepad.cs" />
-    <Compile Include="Library\PackageCache\com.unity.inputsystem@e2c83221d2dc\InputSystem\Events\IInputEventTypeInfo.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@e2c83221d2dc\InputSystem\Actions\InputActionTrace.cs" />
+    <Compile Include="Library\PackageCache\com.unity.inputsystem@e2c83221d2dc\InputSystem\Events\IInputEventTypeInfo.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@e2c83221d2dc\InputSystem\Controls\TouchPhaseControl.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@e2c83221d2dc\InputSystem\Actions\Composites\ButtonWithTwoModifiers.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@e2c83221d2dc\InputSystem\Editor\Analytics\PlayerInputEditorAnalytic.cs" />
@@ -776,6 +776,10 @@
     </Reference>
     <Reference Include="Unity.VisualScripting.Antlr3.Runtime">
       <HintPath>Library\PackageCache\com.unity.visualscripting@1b53f46e931b\Runtime\VisualScripting.Flow\Dependencies\NCalc\Unity.VisualScripting.Antlr3.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>Library\PackageCache\com.unity.nuget.newtonsoft-json@4dfd81071c64\Runtime\AOT\Newtonsoft.Json.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="netstandard">

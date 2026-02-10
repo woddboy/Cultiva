@@ -3,7 +3,19 @@
 --- !u!78 &1
 TagManager:
   serializedVersion: 3
-  tags: []
+  tags:
+  - CropTilemap
+  - MainTilemap
+  - DataManager
+  - FarmManager
+  - UIManager
+  - Canvas
+  - XPText
+  - LevelText
+  - CoinText
+  - GemText
+  - Crop
+  - WSManager
   layers:
   - Default
   - TransparentFX
@@ -11,7 +23,7 @@ TagManager:
   - 
   - Water
   - UI
-  - 
+  - CropButtons
   - 
   - 
   - 
@@ -49,6 +61,12 @@ TagManager:
     locked: 0
   - name: Crops
     uniqueID: 700032189
+    locked: 0
+  - name: SeasonWeatherOverlay
+    uniqueID: 1011143427
+    locked: 0
+  - name: UISprites
+    uniqueID: 3135951367
     locked: 0
   m_RenderingLayers:
   - Default

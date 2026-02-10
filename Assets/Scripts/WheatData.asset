@@ -17,10 +17,11 @@ MonoBehaviour:
   sellAmount: 15
   buyAmount: 10
   growthStages:
-  - {fileID: 2516449989841320819, guid: 7257f6e8eac51c74285af4e3b2e2db87, type: 3}
-  - {fileID: 7130229548664737231, guid: 7257f6e8eac51c74285af4e3b2e2db87, type: 3}
-  - {fileID: 1554560715, guid: 7257f6e8eac51c74285af4e3b2e2db87, type: 3}
-  - {fileID: 2093957486, guid: 7257f6e8eac51c74285af4e3b2e2db87, type: 3}
+  - {fileID: -2118304880418297609, guid: 77fb3bc3e41f0cd4b98e543985bde297, type: 3}
+  - {fileID: 4234567188467153474, guid: 77fb3bc3e41f0cd4b98e543985bde297, type: 3}
+  - {fileID: -1768402583, guid: 77fb3bc3e41f0cd4b98e543985bde297, type: 3}
+  - {fileID: 1562664184, guid: 77fb3bc3e41f0cd4b98e543985bde297, type: 3}
+  - {fileID: -6637217398776421183, guid: 0eb4cfec7e1aa48449dd84227b7163cf, type: 3}
   growTime: 5
   seasons:
   - Winter

@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93b0c34e29cc72846afb1c1fb3d73eb1, type: 3}
+  m_Name: CarrotData
+  m_EditorClassIdentifier: 
+  cropName: Carrot
+  xpAmount: 20
+  sellAmount: 25
+  buyAmount: 17
+  growthStages:
+  - {fileID: 5895900364743121935, guid: 57ff1872c685b544bac55ca6387344ba, type: 3}
+  - {fileID: -7376569710800790053, guid: 57ff1872c685b544bac55ca6387344ba, type: 3}
+  - {fileID: 5094905048062555295, guid: 57ff1872c685b544bac55ca6387344ba, type: 3}
+  - {fileID: -767390553629260297, guid: 57ff1872c685b544bac55ca6387344ba, type: 3}
+  - {fileID: -8250457120191738943, guid: b9dc7ed0000846841943dd301467c81c, type: 3}
+  growTime: 5
+  seasons:
+  - Autumn
+  - Spring
